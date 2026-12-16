@@ -1,6 +1,6 @@
 cask "kelp" do
-  version "0.24.0"
-  sha256 "1f43e110de23d902ee2583e158f26222aa6595e7291c6816484472ea54547d1f"
+  version "0.25.0"
+  sha256 "d33345103db968c514a920bf8c13c17802a19bc0906b312e9015debaed0d44d4"
 
   url "https://github.com/nikiomori/kelp/releases/download/v#{version}/Kelp.dmg"
   name "Kelp"
